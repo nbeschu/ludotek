@@ -30,5 +30,15 @@
         /// </summary>
         /// <remarks>Valorisé uniquement pour les items de Type = "Jeu vidéo"</remarks>
         public bool IsTermine { get; set; }
+
+        /// <summary>
+        /// Est-ce que l'item est platine ?
+        /// </summary>
+        public bool IsPlatine { get; set; }
+
+        /// <summary>
+        /// Date d'ajout
+        /// </summary>
+        public DateTime? DateAjout { get; set; }
     }
 }

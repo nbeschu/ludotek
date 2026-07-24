@@ -11,7 +11,7 @@ namespace Ludotek.Repositories.Respositories
         /// </summary>
         public readonly HttpClient _httpClient;
         private const string ApiKey = "53e0b8ac-7f92-4476-b9a9-424e3250bd10";
-        private const string BaseUrl = "https://wheelofnames.com/api/v2/wheels/private";
+        private const string BaseUrl = "https://wheelofnames.com/api/v3/wheels/private";
 
         /// <summary>
         /// Constructeur avec injection de dépendance
@@ -53,9 +53,9 @@ namespace Ludotek.Repositories.Respositories
                 throw new Exception("Pas de roue trouvée");
             }
 
-            Wheel wheel = wheelResponse.Data?.Wheels?.FirstOrDefault(x => x.WheelConfig?.Title == nomRoue);
+            Wheel wheel = wheelResponse.Data?.Wheels?.FirstOrDefault(x => x.Title == nomRoue);
 
-            if (wheel == null)
+            if (wheel == null || wheel.WheelConfigs == null || !wheel.WheelConfigs.Any(x => x.Title == nomRoue))
             {
                 throw new Exception($"La roue '{nomRoue}' n'existe pas");
             }

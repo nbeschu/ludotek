@@ -39,7 +39,7 @@ namespace Ludotek.Services.Services
             try
             {
                 Wheel wheel = await _wheelRepositoy.GetWheel(nomRoue);
-                wheel.WheelConfig.Entries = wheel.WheelConfig.Entries.FindAll(e => e.Text != "Je relance la roue" && e.Text != "Je paye mon sub");
+                wheel.WheelConfigs[0].Entries = wheel.WheelConfigs[0].Entries.FindAll(e => e.Text != "Je relance la roue" && e.Text != "Je paye mon sub");
 
                 WheelDto wheelDto = _mapper.Map<WheelDto>(wheel);
 
