@@ -1,11 +1,11 @@
 ﻿Nom;Type;Plateforme;Tag;IsTermine;IsPlatine;DateAjout
 Uncharted 4 : A Thief's End;Jeu vidéo;PS4;;true;;
-Final Fantasy XV;Jeu vidéo;PS4;;true;;
+Final Fantasy XV;Jeu vidéo;PS4;;true;true;
 Uncharted : The Nathan's Drake Collection;Jeu vidéo;PS4;;true;;
 Crash Bandicoot N-Sane Trilogy;Jeu vidéo;PS4;;true;;
 Assassin's Creed IV Black Flag;Jeu vidéo;PS4;;true;;
 Resident Evil 4;Jeu vidéo;PS4;;true;;
-Uncharted : The Lost Legacy;Jeu vidéo;PS4;;true;;
+Uncharted : The Lost Legacy;Jeu vidéo;PS4;;true;true;
 Final Fantasy XII The Zodiac Age;Jeu vidéo;PS4;;;;
 Deux Ex : Mankind Divided;Jeu vidéo;PS4;;;;
 The Elder Scrolls V : Skyrim;Jeu vidéo;PS4;;;;
@@ -18,16 +18,16 @@ Dragon Age Inquisition;Jeu vidéo;PS4;;;;
 The Last of Us Remastered;Jeu vidéo;PS4;;true;;
 Batman Arkham Knight;Jeu vidéo;PS4;;true;;
 NBA 2K14;Jeu vidéo;PS4;;true;;
-La Terre du Milieu : L'Ombre du Mordor;Jeu vidéo;PS4;;true;;
-Naruto Shippuden Ultimate Ninja Storm 4;Jeu vidéo;PS4;;true;;
-Assassin's Creed Syndicate;Jeu vidéo;PS4;;true;;
-Assassin's Creed Unity;Jeu vidéo;PS4;;true;;
-Odin Sphere Leifthrasir;Jeu vidéo;PS4;;true;;
-Final Fantasy Type-0 HD;Jeu vidéo;PS4;;true;;
-Need for Speed Rivals;Jeu vidéo;PS4;;;;
+La Terre du Milieu : L'Ombre du Mordor;Jeu vidéo;PS4;;true;true;
+Naruto Shippuden Ultimate Ninja Storm 4;Jeu vidéo;PS4;;true;true;
+Assassin's Creed Syndicate;Jeu vidéo;PS4;;true;true;
+Assassin's Creed Unity;Jeu vidéo;PS4;;true;true;
+Odin Sphere Leifthrasir;Jeu vidéo;PS4;;true;true;
+Final Fantasy Type-0 HD;Jeu vidéo;PS4;;true;true;
+Need for Speed Rivals;Jeu vidéo;PS4;;true;true;
 Tomb Raider;Jeu vidéo;PS4;;true;;
 Shadow of the Tomb Raider;Jeu vidéo;PS4;;;;
-Horizon Zero Dawn;Jeu vidéo;PS4;;true;;
+Horizon Zero Dawn;Jeu vidéo;PS4;;true;true;
 Star Wars Squadrons;Jeu vidéo;PS4;;true;;
 Need for Speed Heat;Jeu vidéo;PS4;;;;
 Tony Hawks Pro Skater 1+2;Jeu vidéo;PS4;;true;;
@@ -35,7 +35,7 @@ Shenmue 1 & 2;Jeu vidéo;PS4;;;;
 Resident Evil 2;Jeu vidéo;PS4;;;;
 Resident Evil 7 Biohazard;Jeu vidéo;PS4;;;;
 Sonic Mania Plus;Jeu vidéo;PS4;;true;;
-Star Wars Jedi : Fallen Order;Jeu vidéo;PS4;;true;;
+Star Wars Jedi : Fallen Order;Jeu vidéo;PS4;;true;true;
 The Last Guardian;Jeu vidéo;PS4;;;;
 Minecraft;Jeu vidéo;PS4;;;;
 Dragon Ball Z : Kakarot;Jeu vidéo;PS4;;;;
@@ -43,42 +43,43 @@ Kingdom Hearts HD 2.8 - Final Chapter Prologue;Jeu vidéo;PS4;;;;
 Dissidia Final Fantasy NT;Jeu vidéo;PS4;;;;
 Final Fantasy VIII Remastered;Jeu vidéo;PS4;;true;;
 Dragons's Crown Pro;Jeu vidéo;PS4;;;;
-Dark Souls Remastered;Jeu vidéo;PS4;;true;;
-Dark Souls II Scholar of the First Sin;Jeu vidéo;PS4;;true;;
-Dark Souls III Game of the Year Edition;Jeu vidéo;PS4;;true;;
-Bloodborne Game of the Year Edition;Jeu vidéo;PS4;;true;;
-Sekiro Shadows Die Twice;Jeu vidéo;PS4;;true;;
+Dark Souls Remastered;Jeu vidéo;PS4;;true;true;
+Dark Souls II Scholar of the First Sin;Jeu vidéo;PS4;;true;true;
+Dark Souls III Game of the Year Edition;Jeu vidéo;PS4;;true;true;
+Bloodborne Game of the Year Edition;Jeu vidéo;PS4;;true;true;
+Sekiro Shadows Die Twice;Jeu vidéo;PS4;;true;true;
 Castlevania Collection;Jeu vidéo;PS4;;;;
 Castlevania Requiem;Jeu vidéo;PS4;;;;
 Castlevania Advance Collection;Jeu vidéo;PS4;;;;
 Nier Replicant;Jeu vidéo;PS4;;;;
-Nier Automata Edition Game of the Yorha;Jeu vidéo;PS4;;true;;
+Nier Automata Edition Game of the Yorha;Jeu vidéo;PS4;;true;true;
 Assassin's Creed Odyssey + Origins;Jeu vidéo;PS4;;;;
 Pro Evolution Soccer 2019;Jeu vidéo;PS4;;;;
 Dragon Ball FighterZ;Jeu vidéo;PS4;;;;
 J-Stars Victory VS+;Jeu vidéo;PS4;;;;
 NBA 2k Playgrounds 2;Jeu vidéo;PS4;;;;
-Marvel Spider-man;Jeu vidéo;PS4;;true;;
-Cuphead;Jeu vidéo;PS4;;true;;
-Hollow Knight;Jeu vidéo;PS4;;true;;
-Céleste;Jeu vidéo;PS4;;true;;
-Tunic;Jeu vidéo;PS4;;true;;
+Marvel Spider-man;Jeu vidéo;PS4;;true;true;
+Cuphead;Jeu vidéo;PS4;;true;true;
+Hollow Knight;Jeu vidéo;PS4;;true;true;
+Céleste;Jeu vidéo;PS4;;true;true;
+Tunic;Jeu vidéo;PS4;;true;true;
 Teenage Mutant Ninja Turtles : The Cowabunga Collection;Jeu vidéo;PS4;;;;
 Vengeful Guardian : Moonrider;Jeu vidéo;PS4;;;;
-God of War;Jeu vidéo;PS4;;true;;
-Theathrythm Final Bar Line;Jeu vidéo;PS4;;true;;
+God of War;Jeu vidéo;PS4;;true;true;
+Theathrythm Final Bar Line;Jeu vidéo;PS4;;true;true;
 Spyro Reignited Trilogy;Jeu vidéo;PS4;;;;
-The Surge 2;Jeu vidéo;PS4;;true;;
+The Surge 2;Jeu vidéo;PS4;;true;true;
 Code Vein;Jeu vidéo;PS4;;true;;
 J-Stars Victory VS+;Jeu vidéo;PS3;;;;
 Naruto Ultimate Ninja Storm;Jeu vidéo;PS3;;true;;
-Assassin's Creed Rogue;Jeu vidéo;PS3;;true;;
+Assassin's Creed Rogue;Jeu vidéo;PS3;;true;true;
 Final Fantasy XIII Lightning Returns;Jeu vidéo;PS3;;;;
-Dante's Inferno;Jeu vidéo;PS3;;true;;
+Dante's Inferno;Jeu vidéo;PS3;;true;true;
 The Jak and Daxter Trilogy;Jeu vidéo;PS3;;;;
 The Ratchet & Clank Trilogy;Jeu vidéo;PS3;;;;
 Kingdom's Hearts - HD 2.5 Remix;Jeu vidéo;PS3;;;;
-Final Fantasy X / X-2 HD Remaster;Jeu vidéo;PS3;;true;;
+Final Fantasy X / X-2 HD Remaster;Jeu vidéo;PS3;;true;true;
+Final Fantasy X / X-2 HD Remaster;Jeu vidéo;PS4;;true;true;
 Tales of Xilia 2;Jeu vidéo;PS3;;;;
 Mirrors Edge;Jeu vidéo;PS3;;true;;
 Ico & Shadow of the Colossus Classics HD;Jeu vidéo;PS3;;true;;
@@ -86,7 +87,7 @@ White Knight Chronicles II;Jeu vidéo;PS3;;true;;
 FIFA 14;Jeu vidéo;PS3;;true;;
 Vanquish;Jeu vidéo;PS3;;true;;
 Prince of Persia The Forgotten Sands;Jeu vidéo;PS3;;;;
-Ni no Kuni : La vengeance de la Sorcière céleste;Jeu vidéo;PS3;;;;
+Ni no Kuni : La vengeance de la Sorcière céleste;Jeu vidéo;PS3;;true;;
 Sonic Generations;Jeu vidéo;PS3;;true;;
 Dishonored;Jeu vidéo;PS3;;true;;
 Sleeping Dogs;Jeu vidéo;PS3;;true;;
@@ -94,34 +95,33 @@ Batman Arkham City;Jeu vidéo;PS3;;true;;
 Prince of Persia Trilogy;Jeu vidéo;PS3;;;;
 Castlevania : Lords of Shadow 2;Jeu vidéo;PS3;;true;;
 Duke Nukem Forever;Jeu vidéo;PS3;;true;;
-Dynasty Warriors : Strikeforce;Jeu vidéo;PS3;;true;;
 Darksiders II;Jeu vidéo;PS3;;true;;
 Tomb Raider;Jeu vidéo;PS3;;true;;
 Resident Evil 5;Jeu vidéo;PS3;;;;
-God of War III;Jeu vidéo;PS3;;true;;
-God of War Collection;Jeu vidéo;PS3;;true;;
+God of War III;Jeu vidéo;PS3;;true;true;
+God of War Collection;Jeu vidéo;PS3;;true;true;
 DmC Devil May Cry;Jeu vidéo;PS3;;true;;
 Devil May Cry 4;Jeu vidéo;PS3;;true;;
 Devil May Cry HD Collection;Jeu vidéo;PS3;;true;;
 Metal Gear Rising Revengeance;Jeu vidéo;PS3;;true;;
 Metal Gear Solid The Legacy Collection;Jeu vidéo;PS3;;;;
 Tales of Xilia;Jeu vidéo;PS3;;;;
-Tales of Graces F;Jeu vidéo;PS3;;;;
-Assassin's Creed III;Jeu vidéo;PS3;;true;;
-Deus Ex : Human Revolution;Jeu vidéo;PS3;;true;;
-Need for Speed Most Wanted;Jeu vidéo;PS3;;true;;
+Tales of Graces F;Jeu vidéo;PS3;;true;;
+Assassin's Creed III;Jeu vidéo;PS3;;true;true;
+Deus Ex : Human Revolution;Jeu vidéo;PS3;;true;true;
+Need for Speed Most Wanted;Jeu vidéo;PS3;;true;true;
 Assassin's Creed Brotherhood;Jeu vidéo;PS3;;true;;
-Bayonetta;Jeu vidéo;PS3;;true;;
-Naruto Shippuden Ultimate Ninja Storm 3;Jeu vidéo;PS3;;true;;
-3D Dot Games Heroes;Jeu vidéo;PS3;;true;;
-Assassin's Creed Revelations;Jeu vidéo;PS3;;true;;
-Demon's Souls;Jeu vidéo;PS3;;true;;
+Bayonetta;Jeu vidéo;PS3;;true;true;
+Naruto Shippuden Ultimate Ninja Storm 3;Jeu vidéo;PS3;;true;true;
+3D Dot Games Heroes;Jeu vidéo;PS3;;true;true;
+Assassin's Creed Revelations;Jeu vidéo;PS3;;true;true;
+Demon's Souls;Jeu vidéo;PS3;;true;true;
 Castlevania : Lords of Shadow;Jeu vidéo;PS3;;true;;
-Darksiders;Jeu vidéo;PS3;;true;;
+Darksiders;Jeu vidéo;PS3;;true;true;
 FIFA 12;Jeu vidéo;PS3;;true;;
 NBA 2K12;Jeu vidéo;PS3;;true;;
-Batman Arkham Asylum;Jeu vidéo;PS3;;true;;
-Final Fantasy XIII-2;Jeu vidéo;PS3;;true;;
+Batman Arkham Asylum;Jeu vidéo;PS3;;true;true;
+Final Fantasy XIII-2;Jeu vidéo;PS3;;true;true;
 Kingdom Hearts - HD 1.5 Remix;Jeu vidéo;PS3;;true;;
 FIFA 13;Jeu vidéo;PS3;;true;;
 Super Street Fighter IV;Jeu vidéo;PS3;;;;
@@ -129,7 +129,7 @@ SoulCalibur V;Jeu vidéo;PS3;;;;
 Final Fantasy XIII;Jeu vidéo;PS3;;true;;
 Bleach : Soul Resurreccion;Jeu vidéo;PS3;;;;
 Assassin's Creed II;Jeu vidéo;PS3;;true;;
-Naruto Shippuden Ultimate Ninja Storm 2;Jeu vidéo;PS3;;true;;
+Naruto Shippuden Ultimate Ninja Storm 2;Jeu vidéo;PS3;;true;true;
 Grand Theft Auto V;Jeu vidéo;PS3;;true;;
 Playstation All-Stars Battle Royale;Jeu vidéo;PS3;;;;
 Afro Samurai;Jeu vidéo;PS3;;true;;
@@ -158,7 +158,7 @@ New Super Mario Bros Wii;Jeu vidéo;Wii;;true;;
 Metroid Prime Trilogy;Jeu vidéo;Wii;;;;
 Super Mario Galaxy;Jeu vidéo;Wii;;true;;
 Super Mario Galaxy 2;Jeu vidéo;Wii;;true;;
-Epic Mickey;Jeu vidéo;Wii;;;;
+Epic Mickey;Jeu vidéo;Wii;;true;;
 Okami;Jeu vidéo;Wii;;true;;
 MadWorld;Jeu vidéo;Wii;;;;
 Geometry Wars : Galaxies;Jeu vidéo;Wii;;;;
@@ -406,17 +406,17 @@ The Legend of Zelda : Spirit Tracks;Jeu vidéo;DS;;;;
 The Legend of Zelda : Phantom Hourglass;Jeu vidéo;DS;;;;
 Hyrule Warrios Legends;Jeu vidéo;3DS;;;;
 Geometry Wars : Galaxies;Jeu vidéo;DS;;;;
-Final Fantasy 3;Jeu vidéo;DS;;;;
+Final Fantasy III;Jeu vidéo;DS;;;;
 Mario Slam Basketball;Jeu vidéo;DS;;;;
 Assassin's Creed Mirage;Jeu vidéo;PS5;;;;
 Blasphemous 2;Jeu vidéo;PS5;;;;
-Prince of Persia : The Lost Crown;Jeu vidéo;PS5;;true;;
+Prince of Persia : The Lost Crown;Jeu vidéo;PS5;;true;true;
 Ghost of Tsushima Director's Cut;Jeu vidéo;PS5;;true;;
-Dead Cells Return to Castlevania;Jeu vidéo;PS5;;true;;
-Nioh Collection;Jeu vidéo;PS5;;true;;
-Returnal;Jeu vidéo;PS5;;true;;
-Demon's Souls;Jeu vidéo;PS5;;true;;
-Stranger of Paradise : Final Fantasy Origin;Jeu vidéo;PS5;;true;;
+Dead Cells Return to Castlevania;Jeu vidéo;PS5;;true;true;
+Nioh Collection;Jeu vidéo;PS5;;true;true;
+Returnal;Jeu vidéo;PS5;;true;true;
+Demon's Souls;Jeu vidéo;PS5;;true;true;
+Stranger of Paradise : Final Fantasy Origin;Jeu vidéo;PS5;;true;true;
 Hades;Jeu vidéo;PS5;;true;;
 Wo Long : Fallen Dynasty;Jeu vidéo;PS5;;;;
 Resident Evil 8 Village;Jeu vidéo;PS5;;;;
@@ -425,9 +425,9 @@ Tales of Arise;Jeu vidéo;PS5;;;;
 Resident Evil 4 Remake;Jeu vidéo;PS5;;;;
 Ratchet & Clank : Rift Apart;Jeu vidéo;PS5;;;;
 Octopath Traveler 2;Jeu vidéo;PS5;;;;
-Final Fantasy VII Remake Intergrade;Jeu vidéo;PS5;;;;
+Final Fantasy VII Remake Intergrade;Jeu vidéo;PS5;;true;true;
 Crisis Core - Final Fantasy VII - Reunion;Jeu vidéo;PS5;;;;
-Lies of P;Jeu vidéo;PS5;;true;;
+Lies of P;Jeu vidéo;PS5;;true;true;
 Hogwarts Legacy;Jeu vidéo;PS5;;;;
 Final Fantasy Pixel Remaster;Jeu vidéo;Switch;;;;
 Xenoblade Chronicles : Definitive Edition;Jeu vidéo;Switch;;;;
@@ -467,22 +467,22 @@ Dark Souls II;Jeu vidéo;PS3;;;;
 Sonic X Shadow Generations;Jeu vidéo;PS5;;true;;
 Red Dead Redemption;Jeu vidéo;PS4;;;;
 Red Dead Redemption 2;Jeu vidéo;PS4;;;;
-Final Fantasy 16;Jeu vidéo;PS5;;;;
+Final Fantasy XVI;Jeu vidéo;PS5;;;;
 Xenoblade Chronicles X Definitive Edition;Jeu vidéo;Switch;;;;
 The Legend of Zelda : Echoes of Wisdom;Jeu vidéo;Switch;;;;
 Paper Mario : La Porte Millénaire;Jeu vidéo;Switch;;;;
 Kingdom Hearts Melody of Memory;Jeu vidéo;PS4;;;;
-Sonic Frontiers;Jeu vidéo;PS5;;true;;
+Sonic Frontiers;Jeu vidéo;PS5;;true;true;
 Gotham Knights;Jeu vidéo;PS5;;;;
 Okami HD;Jeu vidéo;PS4;;;;
 Kingdom Hearts 1.5 + 2.5 ReMix;Jeu vidéo;PS4;;;;
 Lord of the Fallen;Jeu vidéo;PS5;;;;
 Suikoden I & II HD Remaster;Jeu vidéo;PS5;;;;
-The Messenger;Jeu vidéo;PS5;;;;
+The Messenger;Jeu vidéo;PS5;;true;true;
 Black Myth Wukong;Jeu vidéo;PS5;;;;
 Castlevania Dominus Collection;Jeu vidéo;PS5;;;;
 God of War III Remastered;Jeu vidéo;PS4;;;;
-Clair Obscur : Expedition 33;Jeu vidéo;PS5;;;;
+Clair Obscur : Expedition 33;Jeu vidéo;PS5;;true;true;
 Nintendo World Championships : NES Edition;Jeu vidéo;Switch;;true;;
 The Legend of Zelda : Link's Awakening;Jeu vidéo;Switch;;;;
 The Legend of Zelda : Skyward Sword HD;Jeu vidéo;Switch;;true;;
@@ -491,7 +491,7 @@ The Last of Us 2 Remastered;Jeu vidéo;PS5;;;;
 Wuchang : Fallen Feathers;Jeu vidéo;PS5;;;;
 The First Berserker : Khazan;Jeu vidéo;PS5;;;;
 Star Ocean The Second Story R;Jeu vidéo;PS5;;;;
-Ender Lilies;Jeu vidéo;PS4;;true;;
+Ender Lilies;Jeu vidéo;PS4;;true;true;
 Ender Magnolia;Jeu vidéo;PS4;;;;
 Sayonara Wild Hearts;Jeu vidéo;PS4;;;;
 Legacy of Kain Soul Reaver 1 & 2 Remastered;Jeu vidéo;PS5;;;;
@@ -502,7 +502,7 @@ Metroid Prime 4 : Beyond;Jeu vidéo;Switch 2;;;;23/01/2026
 Ninja Gaiden 4;Jeu vidéo;PS5;;;;23/01/2026;
 Enotria : The Last Song;Jeu vidéo;PS5;;;;23/01/2026
 Spiderman 2;Jeu vidéo;PS5;;;;23/01/2026
-Astrobot;Jeu vidéo;PS5;;;;23/01/2026
+Astrobot;Jeu vidéo;PS5;;true;true;23/01/2026
 Mandragora : Whispers of the Witch Tree;Jeu vidéo;PS5;;;;23/01/2026
 Cyberpunk 2077;Jeu vidéo;PS5;;;;23/01/2026
 Elden Ring;Jeu vidéo;PS5;;;;23/01/2026
@@ -517,27 +517,26 @@ Fate Stay Night : Heaven's Feel;Anime;BluRay;Coffret;;;23/01/2026
 Cowboy Bebop;Anime;BluRay;Coffret;;;23/01/2026
 The Last Faith;Jeu vidéo;PS5;;;;31/12/2026
 Rogue Legacy 2;Jeu vidéo;PS5;;;;31/12/2026
-Prince of Persia : The Lost Crown;Jeu vidéo;PS5;;;;31/12/2026
 Another Crab's Treasure;Jeu vidéo;PS5;;;;31/12/2026
-Absolum;Jeu vidéo;PS5;;;;31/12/2026
+Absolum;Jeu vidéo;PS5;;true;true;31/12/2026
 Crimson Desert;Jeu vidéo;PS5;;;;31/12/2026
-Final Fantasy VII Rebirth;Jeu vidéo;PS5;;;;31/12/2026
-Hyrule Warriors : Les Chroniques du Sceau;Jeu vidéo;Switch 2;;true;;31/12/2026
-Rhythm Paradise Groove;Jeu vidéo;Switch;;true;;31/12/2026
-Sonic Forces;Jeu vidéo;PS4;;true;;31/12/2026
-Hell is Us;Jeu vidéo;PS5;;true;;31/12/2026
-Skull and Bones;Jeu vidéo;PS5;;true;;31/12/2026
-The Adventures of Elliot : The Millenium Tales;Jeu vidéo;PS5;;true;;31/12/2026
-La Terre du Milieu : L'Ombre de la Guerre;Jeu vidéo;PS4;;true;;31/12/2026
-Sleeping Dogs Definitive Edition;Jeu vidéo;PS4;;true;;31/12/2026
-Castlevania : Belmont's Curse;Jeu vidéo;PS5;;true;;31/12/2026
-Dragon Quest 3 HD-2D Remake;Jeu vidéo;PS5;;true;;31/12/2026
-Tales of Eternia Remastered;Jeu vidéo;PS5;;true;;31/12/2026
-Tales of Berseria Remastered;Jeu vidéo;PS5;;true;;31/12/2026
-The Rogue Prince of Persia;Jeu vidéo;PS5;;true;;31/12/2026
-Assassin's Creed Shadows;Jeu vidéo;PS5;;true;;31/12/2026
-Mortal Shell 2;Jeu vidéo;PS5;;true;;31/12/2026
-Valor Mortis;Jeu vidéo;PS5;;true;;31/12/2026
-Code Vein 2;Jeu vidéo;PS5;;true;;31/12/2026
+Final Fantasy VII Rebirth;Jeu vidéo;PS5;;true;true;31/12/2026
+Hyrule Warriors : Les Chroniques du Sceau;Jeu vidéo;Switch 2;;;;31/12/2026
+Rhythm Paradise Groove;Jeu vidéo;Switch;;;;31/12/2026
+Sonic Forces;Jeu vidéo;PS4;;;;31/12/2026
+Hell is Us;Jeu vidéo;PS5;;;;31/12/2026
+Skull and Bones;Jeu vidéo;PS5;;;;31/12/2026
+The Adventures of Elliot : The Millenium Tales;Jeu vidéo;PS5;;true;true;31/12/2026
+La Terre du Milieu : L'Ombre de la Guerre;Jeu vidéo;PS4;;;;31/12/2026
+Sleeping Dogs Definitive Edition;Jeu vidéo;PS4;;;;31/12/2026
+Castlevania : Belmont's Curse;Jeu vidéo;PS5;;true;true;31/12/2026
+Dragon Quest 3 HD-2D Remake;Jeu vidéo;PS5;;;;31/12/2026
+Tales of Eternia Remastered;Jeu vidéo;PS5;;;;31/12/2026
+Tales of Berseria Remastered;Jeu vidéo;PS5;;;;31/12/2026
+The Rogue Prince of Persia;Jeu vidéo;PS5;;;;31/12/2026
+Assassin's Creed Shadows;Jeu vidéo;PS5;;;;31/12/2026
+Mortal Shell 2;Jeu vidéo;PS5;;;;31/12/2026
+Valor Mortis;Jeu vidéo;PS5;;;;31/12/2026
+Code Vein 2;Jeu vidéo;PS5;;;;31/12/2026
 Mighty n°9;Jeu vidéo;PS4;;true;;31/12/2026
-The Legend of Zelda : Ocarina of Time;Jeu vidéo;Switch 2;;true;;
+The Legend of Zelda : Ocarina of Time;Jeu vidéo;Switch 2;;;;
