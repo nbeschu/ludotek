@@ -8,10 +8,12 @@ var dataStore = new CsvDataStore();
 try
 {
     dataStore.Load();
+    Console.WriteLine($"Catalogue chargé : {dataStore.Jeux.Count} jeux, {dataStore.FilmsSeries.Count} films/séries et {dataStore.Animes.Count} animes.");
 }
 catch (Exception ex)
 {
-    Console.WriteLine(ex.Message);
+    Console.Error.WriteLine(ex);
+    throw;
 }
 
 builder.Services.AddSingleton<IDataStore>(dataStore);

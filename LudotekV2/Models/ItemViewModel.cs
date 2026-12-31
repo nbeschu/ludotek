@@ -23,6 +23,8 @@
         /// <remarks>Valorisé uniquement pour les items de Type = "Jeu vidéo"</remarks>
         public string IsTermine { get; set; }
 
+        public DateTime? DateAjout { get; set; }
+
         /// <summary>
         /// Liste des tags
         /// </summary>

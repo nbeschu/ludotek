@@ -37,7 +37,7 @@ namespace LudotekV2.Controllers
         public IActionResult Index()
         {
             // Appel au business
-            IEnumerable<ItemDto> items = _ludothequeService.GetByType("Jeu vidéo");
+            IEnumerable<ItemDto> items = _ludothequeService.GetByType("Jeu vidÃ©o");
 
             List<ItemViewModel> itemsModel = _mapper.Map<List<ItemViewModel>>(items);
 
@@ -47,7 +47,7 @@ namespace LudotekV2.Controllers
         public IActionResult FilmsSeries()
         {
             // Appel au business
-            IEnumerable<ItemDto> items = _ludothequeService.GetByType("Film/Série");
+            IEnumerable<ItemDto> items = _ludothequeService.GetByType("Film/SÃ©rie");
 
             List<ItemViewModel> itemsModel = _mapper.Map<List<ItemViewModel>>(items);
 

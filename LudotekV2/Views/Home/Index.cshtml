@@ -4,12 +4,67 @@
 }
 
 @model List<ItemViewModel>
+@{
+    var limiteNouveaute = DateTime.Today.AddDays(-30);
+    var nouveauxJeux = Model
+        .Where(item => item.DateAjout.HasValue && item.DateAjout.Value.Date >= limiteNouveaute && item.DateAjout.Value.Date <= DateTime.Today)
+        .OrderByDescending(item => item.DateAjout)
+        .ToList();
+}
 
-<div class="text-center">
-    <h1 class="display-4">Les jeux vidéos</h1>
+<div class="text-center mb-3">
+    <h1 class="display-4 mb-0">Les jeux vidéos</h1>
 </div>
 
-<div class="mt-5">
+@if (nouveauxJeux.Count > 0)
+{
+    <section class="mb-4" aria-label="Jeux récemment ajoutés">
+        <h2 class="h4 mb-3">Ajoutés ces 30 derniers jours</h2>
+        <div id="nouveauxJeuxCarousel" class="carousel slide mx-auto ludotek-new-games" data-bs-ride="false" data-bs-touch="true">
+            <div class="carousel-inner">
+                @for (var start = 0; start < nouveauxJeux.Count; start += 3)
+                {
+                    <div class="carousel-item @(start == 0 ? "active" : "")">
+                        <div class="row row-cols-1 row-cols-md-3 g-2 px-5">
+                            @for (var index = start; index < Math.Min(start + 3, nouveauxJeux.Count); index++)
+                            {
+                                var jeu = nouveauxJeux[index];
+                                <div class="col">
+                                    <div class="card h-100">
+                                        <div class="card-body text-center py-3">
+                                            <h3 class="h6 card-title mb-2">@jeu.Nom</h3>
+                                            <p class="card-text mb-1">@jeu.Plateforme</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+                }
+            </div>
+            @if (nouveauxJeux.Count > 1)
+            {
+                <button class="carousel-control-prev" type="button" data-bs-target="#nouveauxJeuxCarousel" data-bs-slide="prev" aria-label="Jeu précédent">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#nouveauxJeuxCarousel" data-bs-slide="next" aria-label="Jeu suivant">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+                <div class="carousel-indicators position-static mt-0 mb-0">
+                @for (var index = 0; index < (nouveauxJeux.Count + 2) / 3; index++)
+                    {
+                    <button type="button" data-bs-target="#nouveauxJeuxCarousel" data-bs-slide-to="@index" class="@(index == 0 ? "active" : "")" aria-label="Page @(index + 1)" aria-current="@(index == 0 ? "true" : null)"></button>
+                    }
+                </div>
+                <div class="text-center small text-body-secondary mt-0" aria-live="polite">
+                    <span id="nouveauxJeuxPosition">1</span> / @((nouveauxJeux.Count + 2) / 3)
+                </div>
+            }
+        </div>
+    </section>
+}
+
+<div class="mt-4">
     <table id="table"
            class="table table-striped table-hover"
            data-toggle="table"
@@ -32,7 +87,13 @@
             @foreach (var item in Model)
             {
                 <tr>
-                    <td>@item.Nom</td>
+                    <td>
+                        @item.Nom
+                        @if (item.DateAjout.HasValue && item.DateAjout.Value.Date >= limiteNouveaute && item.DateAjout.Value.Date <= DateTime.Today)
+                        {
+                            <span class="badge text-bg-success ms-2">Nouveau</span>
+                        }
+                    </td>
                     <td>@item.Plateforme</td>
                     <td>@item.IsTermine</td>
                 </tr>
@@ -40,3 +101,48 @@
         </tbody>
     </table>
 </div>
+
+@section Scripts {
+    @if (nouveauxJeux.Count > 3)
+    {
+        <script>
+            const carousel = document.getElementById('nouveauxJeuxCarousel');
+            const carouselInner = carousel.querySelector('.carousel-inner');
+            const position = document.getElementById('nouveauxJeuxPosition');
+
+            function updateCardHeight() {
+                carousel.style.removeProperty('--ludotek-new-game-card-height');
+                const slides = Array.from(carouselInner.querySelectorAll('.carousel-item'));
+                const maxHeight = slides.reduce((height, slide) => {
+                    const probe = slide.cloneNode(true);
+                    probe.classList.add('active');
+                    Object.assign(probe.style, {
+                        display: 'block',
+                        position: 'absolute',
+                        visibility: 'hidden',
+                        float: 'none',
+                        width: '100%',
+                        marginRight: '0',
+                        left: '0',
+                        top: '0'
+                    });
+                    carouselInner.appendChild(probe);
+                    const slideMaxHeight = Array.from(probe.querySelectorAll('.card'))
+                        .reduce((cardHeight, card) => Math.max(cardHeight, card.getBoundingClientRect().height), 0);
+                    probe.remove();
+                    return Math.max(height, slideMaxHeight);
+                }, 0);
+
+                carousel.style.setProperty('--ludotek-new-game-card-height', `${Math.ceil(maxHeight)}px`);
+            }
+
+            updateCardHeight();
+            document.fonts.ready.then(updateCardHeight);
+            window.addEventListener('resize', updateCardHeight);
+
+            carousel.addEventListener('slid.bs.carousel', function (event) {
+                position.textContent = event.to + 1;
+            });
+        </script>
+    }
+}
