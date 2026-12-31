@@ -20,7 +20,7 @@
 {
     <section class="mb-4" aria-label="Jeux récemment ajoutés">
         <h2 class="h4 mb-3">Ajoutés ces 30 derniers jours</h2>
-        <div id="nouveauxJeuxCarousel" class="carousel slide mx-auto ludotek-new-games" data-bs-ride="false" data-bs-touch="true">
+        <div id="nouveauxJeuxCarousel" class="carousel slide mx-auto ludotek-new-games d-none d-md-block" data-bs-ride="false" data-bs-touch="true">
             <div class="carousel-inner">
                 @for (var start = 0; start < nouveauxJeux.Count; start += 3)
                 {
@@ -42,7 +42,7 @@
                     </div>
                 }
             </div>
-            @if (nouveauxJeux.Count > 1)
+            @if (nouveauxJeux.Count > 3)
             {
                 <button class="carousel-control-prev" type="button" data-bs-target="#nouveauxJeuxCarousel" data-bs-slide="prev" aria-label="Jeu précédent">
                     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
@@ -58,6 +58,38 @@
                 </div>
                 <div class="text-center small text-body-secondary mt-0" aria-live="polite">
                     <span id="nouveauxJeuxPosition">1</span> / @((nouveauxJeux.Count + 2) / 3)
+                </div>
+            }
+        </div>
+        <div id="nouveauxJeuxCarouselMobile" class="carousel slide mx-auto ludotek-new-games d-md-none" data-bs-ride="false" data-bs-touch="true">
+            <div class="carousel-inner">
+                @for (var index = 0; index < nouveauxJeux.Count; index++)
+                {
+                    var jeu = nouveauxJeux[index];
+                    <div class="carousel-item @(index == 0 ? "active" : "")">
+                        <div class="row g-2 px-5">
+                            <div class="col">
+                                <div class="card h-100">
+                                    <div class="card-body text-center py-3">
+                                        <h3 class="h6 card-title mb-2">@jeu.Nom</h3>
+                                        <p class="card-text mb-1">@jeu.Plateforme</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+            @if (nouveauxJeux.Count > 1)
+            {
+                <button class="carousel-control-prev" type="button" data-bs-target="#nouveauxJeuxCarouselMobile" data-bs-slide="prev" aria-label="Jeu précédent">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#nouveauxJeuxCarouselMobile" data-bs-slide="next" aria-label="Jeu suivant">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </button>
+                <div class="text-center small text-body-secondary mt-0" aria-live="polite">
+                    <span id="nouveauxJeuxPositionMobile">1</span> / @nouveauxJeux.Count
                 </div>
             }
         </div>
@@ -103,16 +135,28 @@
 </div>
 
 @section Scripts {
-    @if (nouveauxJeux.Count > 3)
+    @if (nouveauxJeux.Count > 1)
     {
         <script>
-            const carousel = document.getElementById('nouveauxJeuxCarousel');
-            const carouselInner = carousel.querySelector('.carousel-inner');
-            const position = document.getElementById('nouveauxJeuxPosition');
+            const carousels = [
+                {
+                    element: document.getElementById('nouveauxJeuxCarousel'),
+                    position: document.getElementById('nouveauxJeuxPosition')
+                },
+                {
+                    element: document.getElementById('nouveauxJeuxCarouselMobile'),
+                    position: document.getElementById('nouveauxJeuxPositionMobile')
+                }
+            ];
 
-            function updateCardHeight() {
-                carousel.style.removeProperty('--ludotek-new-game-card-height');
+            function updateCardHeight(carousel) {
+                if (getComputedStyle(carousel).display === 'none') {
+                    return;
+                }
+
+                const carouselInner = carousel.querySelector('.carousel-inner');
                 const slides = Array.from(carouselInner.querySelectorAll('.carousel-item'));
+                carousel.style.removeProperty('--ludotek-new-game-card-height');
                 const maxHeight = slides.reduce((height, slide) => {
                     const probe = slide.cloneNode(true);
                     probe.classList.add('active');
@@ -136,13 +180,19 @@
                 carousel.style.setProperty('--ludotek-new-game-card-height', `${Math.ceil(maxHeight)}px`);
             }
 
-            updateCardHeight();
-            document.fonts.ready.then(updateCardHeight);
-            window.addEventListener('resize', updateCardHeight);
+            function updateVisibleCardHeights() {
+                carousels.forEach(({ element }) => updateCardHeight(element));
+            }
 
-            carousel.addEventListener('slid.bs.carousel', function (event) {
-                position.textContent = event.to + 1;
+            carousels.forEach(({ element, position }) => {
+                element.addEventListener('slid.bs.carousel', function (event) {
+                    position.textContent = event.to + 1;
+                });
             });
+
+            updateVisibleCardHeights();
+            document.fonts.ready.then(updateVisibleCardHeights);
+            window.addEventListener('resize', updateVisibleCardHeights);
         </script>
     }
 }
