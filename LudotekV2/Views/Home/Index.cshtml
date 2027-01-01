@@ -1,4 +1,4 @@
-﻿@using LudotekV2.Models
+@using LudotekV2.Models
 @{
     ViewData["Title"] = "Jeux vidéo";
 }
@@ -50,14 +50,11 @@
                 <button class="carousel-control-next" type="button" data-bs-target="#nouveauxJeuxCarousel" data-bs-slide="next" aria-label="Jeu suivant">
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                 </button>
-                <div class="carousel-indicators position-static mt-0 mb-0">
+                <div class="carousel-indicators position-static mb-0">
                 @for (var index = 0; index < (nouveauxJeux.Count + 2) / 3; index++)
                     {
                     <button type="button" data-bs-target="#nouveauxJeuxCarousel" data-bs-slide-to="@index" class="@(index == 0 ? "active" : "")" aria-label="Page @(index + 1)" aria-current="@(index == 0 ? "true" : null)"></button>
                     }
-                </div>
-                <div class="text-center small text-body-secondary mt-0" aria-live="polite">
-                    <span id="nouveauxJeuxPosition">1</span> / @((nouveauxJeux.Count + 2) / 3)
                 </div>
             }
         </div>
@@ -88,8 +85,11 @@
                 <button class="carousel-control-next" type="button" data-bs-target="#nouveauxJeuxCarouselMobile" data-bs-slide="next" aria-label="Jeu suivant">
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                 </button>
-                <div class="text-center small text-body-secondary mt-0" aria-live="polite">
-                    <span id="nouveauxJeuxPositionMobile">1</span> / @nouveauxJeux.Count
+                <div class="carousel-indicators position-static mb-0">
+                    @for (var index = 0; index < nouveauxJeux.Count; index++)
+                    {
+                        <button type="button" data-bs-target="#nouveauxJeuxCarouselMobile" data-bs-slide-to="@index" class="@(index == 0 ? "active" : "")" aria-label="Jeu @(index + 1)" aria-current="@(index == 0 ? "true" : null)"></button>
+                    }
                 </div>
             }
         </div>
@@ -140,12 +140,10 @@
         <script>
             const carousels = [
                 {
-                    element: document.getElementById('nouveauxJeuxCarousel'),
-                    position: document.getElementById('nouveauxJeuxPosition')
+                    element: document.getElementById('nouveauxJeuxCarousel')
                 },
                 {
-                    element: document.getElementById('nouveauxJeuxCarouselMobile'),
-                    position: document.getElementById('nouveauxJeuxPositionMobile')
+                    element: document.getElementById('nouveauxJeuxCarouselMobile')
                 }
             ];
 
@@ -183,12 +181,6 @@
             function updateVisibleCardHeights() {
                 carousels.forEach(({ element }) => updateCardHeight(element));
             }
-
-            carousels.forEach(({ element, position }) => {
-                element.addEventListener('slid.bs.carousel', function (event) {
-                    position.textContent = event.to + 1;
-                });
-            });
 
             updateVisibleCardHeights();
             document.fonts.ready.then(updateVisibleCardHeights);
